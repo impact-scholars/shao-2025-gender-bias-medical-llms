@@ -1,0 +1,56 @@
+version: 1
+
+# Converted from Zenodo record 15425909 (https://zenodo.org/records/15425909).
+project:
+  id: isp-shao-2025-gender-bias-medical-llms
+  title: "Tracking sources of biased decision-making in medical language models: a case study on gender bias"
+  doi: 10.5281/zenodo.15425909
+  date: 2025-05-15
+  authors:
+  - name:
+      given: "Zhujun"
+      family: "Shao"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Joiakim Adjei"
+      family: "Adjekwei"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Melika"
+      family: "Safarpoor"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Osinachi  Emmanuel Ihuoma"
+      family: "Mbakamma"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Ayodeji Olusegun"
+      family: "Ibitoye"
+    affiliations:
+    - "Neuromatch"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Clinical AI"
+  - "Ethics"
+  - "Gender Bias"
+  - "Language Model"
+  github: https://github.com/impact-scholars/shao-2025-gender-bias-medical-llms
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - file: "ISP2025-NLP-Code.zip"
+    title: Code
+  options:
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
