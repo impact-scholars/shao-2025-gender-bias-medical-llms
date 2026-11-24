@@ -1,54 +1,55 @@
 version: 1
 
-# Converted from Zenodo record 15425909 (https://zenodo.org/records/15425909).
+# Converted from Zenodo record 15425909 (https://zenodo.org/records/15425909): manuscript PDF,
+# supplementary PDF, CRediT sheet, figure and code.
 project:
   id: isp-shao-2025-gender-bias-medical-llms
   title: "Tracking sources of biased decision-making in medical language models: a case study on gender bias"
   doi: 10.5281/zenodo.15425909
   date: 2025-05-15
   authors:
-  - name:
-      given: "Zhujun"
-      family: "Shao"
+  - name: Zhujun Shao
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Joiakim Adjei"
-      family: "Adjekwei"
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Joiakim Adjei Adjekwei
+    orcid: 0009-0006-0059-5077
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Melika"
-      family: "Safarpoor"
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Melika Safarpoor
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Osinachi  Emmanuel Ihuoma"
-      family: "Mbakamma"
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Investigation, Software, Writing - review & editing]
+  - name: Osinachi Emmanuel Ihuoma Mbakamma
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Ayodeji Olusegun"
-      family: "Ibitoye"
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Formal analysis, Writing - original draft, Writing - review & editing]
+  - name: Ayodeji Olusegun Ibitoye
     affiliations:
-    - "Neuromatch"
-    # roles: from the CRediT sheet
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Formal analysis, Methodology, Project administration, Resources, Software, Supervision, Writing - original draft, Writing - review & editing]
   keywords:
-  - "Clinical AI"
-  - "Ethics"
-  - "Gender Bias"
-  - "Language Model"
+  - Clinical AI
+  - Ethics
+  - Gender Bias
+  - Language Model
   github: https://github.com/impact-scholars/shao-2025-gender-bias-medical-llms
   bibliography:
   - bib.bib
   toc:
   - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
   downloads:
-  - file: "ISP2025-NLP-Code.zip"
+  - file: ISP2025-NLP-Code.zip
     title: Code
   options:
     oaktree-sapling:
