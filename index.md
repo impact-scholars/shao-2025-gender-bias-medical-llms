@@ -6,6 +6,10 @@ acknowledgements: |
   We acknowledge the Impact Scholars Program and recognize the contributions of former team member Dylan Feldner, teaching assistants, and mentors who are involved.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15425909>.
+:::
+
 # Background
 
 Recently, large language models (LLMs) showed comparable performance as human doctors [@goh2025; @tu2024], indicating potential application of AI doctors in healthcare. On the other hand, AI doctors seemed to be as biased as human—LLMs make medical decisions with biases in socioeconomic status, age, gender, and ethnicity [@omar2025], the exact same biases existing in healthcare [@caballo2021; @ganguli2024; @hall2015; @westergaard2019]. Therefore, the industry and the society need to be cautious that the application of LLMs shall not accelerate healthcare inequality. Nevertheless, for efficient and effective prevention or remedies, we first need to understand and target the sources of bias. There are three potential sources: bias in language models (LMs) like LLMs, [@bolukbasi2016; @caliskan2017; @echterhoff2024], bias in clinical data [@fitzgerald2017; @hall2015], and the interaction between the two.
